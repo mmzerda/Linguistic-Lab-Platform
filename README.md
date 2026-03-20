@@ -21,3 +21,5 @@ import pyarabic.araby as araby
 text = "ذَٰلِكَ" 
 print(araby.strip_tashkeel(text)) 
 # المخرج: "ذلك" (ضاعت الألف الخنجرية، ضاعت الهوية البنيوية)
+## Project Philosophy
+GainInsight transcends the 'Just 2 Learn' model. We provide the architectural tools for linguistic and cognitive empowerment, merging classical logic with modern AI frameworks like Python and Docker.
